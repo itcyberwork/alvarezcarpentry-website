@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alvarez Carpentry LLC | Structural Framing &amp; Custom Carpentry</title>
+  <meta name="description" content="Alvarez Carpentry LLC provides precision structural framing, custom home additions, roof trusses, subfloor systems, and residential carpentry. Call (586) 883-2714 for a free estimate.">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-warm: #f6f4ef;
+      --bg-card: #ffffff;
+      --bg-slate: #161b22;
+      --text-dark: #161b22;
+      --text-body: #4b5563;
+      --text-muted: #6b7280;
+      --gold: #c68b22;
+      --gold-dark: #a97316;
+      --gold-soft: #fdf6e7;
+      --border: #e5e7eb;
+      --shadow-sm: 0 4px 16px rgba(17, 24, 39, 0.06);
+      --shadow-md: 0 14px 36px rgba(17, 24, 39, 0.10);
+      --max-w: 1180px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-white);
+      color: var(--text-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    /* Top Info Strip */
+    .topbar {
+      background: var(--bg-slate);
+      color: #d1d5db;
+      font-size: 13px;
+    }
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-weight: 600;
+    }
+    .topbar a:hover { color: #f3c265; }
+
+    /* Crisp White Sticky Header (Blends Seamlessly With Official Logo) */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+    }
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-logo-wrap img {
+      height: 54px;
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-text strong {
+      display: block;
+      font-size: 17px;
+      letter-spacing: 0.3px;
+      color: var(--text-dark);
+      text-transform: uppercase;
+      font-weight: 900;
+    }
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      color: var(--gold-dark);
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+    nav a {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #374151;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--gold-dark); }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: #f3f4f6;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      overflow: hidden;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: #4b5563;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--bg-slate);
+      color: #ffffff;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--gold);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(198, 139, 34, 0.28);
+    }
+    .btn-primary:hover { background: var(--gold-dark); }
+    .btn-dark {
+      background: var(--bg-slate);
+      color: #ffffff;
+    }
+    .btn-dark:hover { background: #262f3b; }
+    .btn-outline-dark {
+      background: #ffffff;
+      color: var(--text-dark);
+      border: 1.5px solid #cbd5e1;
+    }
+    .btn-outline-dark:hover {
+      border-color: var(--gold);
+      color: var(--gold-dark);
+    }
+
+    /* Bright Editorial Split Hero */
+    .hero {
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg-warm) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 58px 20px 68px;
+    }
+    .hero-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--gold-soft);
+      border: 1px solid rgba(198, 139, 34, 0.38);
+      color: var(--gold-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.4vw, 50px);
+      line-height: 1.12;
+      font-weight: 900;
+      color: var(--text-dark);
+      margin-bottom: 18px;
+      letter-spacing: -0.6px;
+    }
+    .hero p {
+      font-size: 17px;
+      color: var(--text-body);
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+    .hero-hl strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--text-dark);
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+    .hero-hl span {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.35;
+      display: block;
+    }
+    .hero-photo-frame {
+      position: relative;
+      background: #ffffff;
+      padding: 10px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+    .hero-photo-frame img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .hero-photo-caption {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      right: 24px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(6px);
+      padding: 12px 16px;
+      border-radius: 10px;
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-photo-caption strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--text-dark);
+    }
+    .hero-photo-caption span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .hero-call-pill {
+      background: var(--bg-slate);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    /* Sections */
+    section { padding: 78px 20px; }
+    .container { max-width: var(--max-w); margin: 0 auto; }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 8px;
+      display: block;
+    }
+    .section-head h2 {
+      font-size: clamp(26px, 3.4vw, 38px);
+      font-weight: 900;
+      color: var(--text-dark);
+      line-height: 1.18;
+      margin-bottom: 10px;
+    }
+    .section-head p {
+      color: var(--text-body);
+      font-size: 16px;
+    }
+
+    /* Services (Crisp White) */
+    .services-section {
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border);
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+    .service-card:hover {
+      background: #ffffff;
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-sm);
+    }
+    .service-num {
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--gold-dark);
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+      display: inline-block;
+      background: var(--gold-soft);
+      border: 1px solid rgba(198, 139, 34, 0.3);
+      padding: 3px 10px;
+      border-radius: 5px;
+    }
+    .service-card h3 {
+      font-size: 18.5px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+    .service-card p {
+      font-size: 14.5px;
+      color: var(--text-body);
+    }
+
+    /* Real Projects Gallery (Warm Off-White with Pure White Cards) */
+    .projects-section {
+      background: var(--bg-warm);
+      border-bottom: 1px solid var(--border);
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px;
+    }
+    .project-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+    .project-img-wrap {
+      height: 310px;
+      overflow: hidden;
+      background: #eef0f3;
+      position: relative;
+    }
+    .project-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .project-card:hover .project-img-wrap img { transform: scale(1.04); }
+    .project-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--text-dark);
+      border: 1px solid rgba(198, 139, 34, 0.5);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+    .project-body { padding: 20px 22px 24px; }
+    .project-body h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+    .project-body p {
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    /* Why Us (Pure Crisp White) */
+    .why-section {
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border);
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .why-logo-panel {
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+      text-align: center;
+    }
+    .why-logo-panel img {
+      max-width: 290px;
+      margin: 0 auto 18px;
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .why-logo-panel p {
+      color: var(--text-body);
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .pillar {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .pillar h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+    .pillar p {
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+
+    /* Contact / Quote (Bright Warm Off-White) */
+    .contact-section {
+      background: var(--bg-warm);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .contact-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .contact-item {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .contact-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .contact-item small {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold-dark);
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .contact-item a, .contact-item span {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+    .contact-item a:hover { color: var(--gold-dark); }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .form-group label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      background: #f9fafb;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      color: var(--text-dark);
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      background: #ffffff;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(198, 139, 34, 0.14);
+    }
+    .form-note {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--bg-slate);
+      color: #d1d5db;
+      padding: 28px 20px;
+      text-align: center;
+      font-size: 13.5px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(15, 23, 42, 0.9);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: 960px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+    }
+    .lightbox-inner img {
+      max-height: 80vh;
+      margin: 0 auto;
+      border-radius: 10px;
+      border: 3px solid #ffffff;
+    }
+    .lightbox-caption {
+      margin-top: 14px;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: -42px;
+      right: 0;
+      background: #ffffff;
+      color: var(--text-dark);
+      border: none;
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    @media (max-width: 960px) {
+      nav { display: none; }
+      .hero-inner, .why-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero-photo-frame img { height: 360px; }
+    }
+    @media (max-width: 600px) {
+      .hero-highlights, .pillars-grid, .form-grid { grid-template-columns: 1fr; }
+      .brand-text strong { font-size: 14px; }
+      .brand-logo-wrap img { height: 42px; }
+      .nav-actions .btn { padding: 9px 12px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Strip -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div data-i18n="topbarLeft">Alvarez Carpentry LLC | Residential Framing &amp; Custom Carpentry</div>
+      <div class="topbar-right">
+        <a href="tel:+15868832714" data-i18n="topbarPhone">Call Today: (586) 883-2714</a>
+        <a href="mailto:info@alvarezcarpentry.com">info@alvarezcarpentry.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Crisp White Sticky Header -->
+  <header>
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-logo-wrap">
+          <img src="images/logo.jpg" alt="Alvarez Carpentry LLC Logo">
+        </div>
+        <div class="brand-text">
+          <strong>Alvarez Carpentry LLC</strong>
+          <span data-i18n="brandTag">Framing &amp; Construction</span>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#why-us" data-i18n="navWhy">About</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
+          <button type="button" class="lang-btn" id="btnEs" onclick="setLang('es')">ES</button>
+        </div>
+        <a href="tel:+15868832714" class="btn btn-primary">(586) 883-2714</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Bright Split Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge" data-i18n="heroBadge">Broad Vision | Honest Service | Great Value</div>
+        <h1 data-i18n="heroTitle">Precision Structural Framing &amp; Custom Carpentry</h1>
+        <p data-i18n="heroSubtitle">Our goal then and now is to deliver quality, on-time carpentry and framing projects built with solid craftsmanship, honest communication, and structural accuracy.</p>
+        <div class="hero-ctas">
+          <a href="tel:+15868832714" class="btn btn-primary" data-i18n="ctaCall">Call (586) 883-2714</a>
+          <a href="#contact" class="btn btn-outline-dark" data-i18n="ctaQuote">Get a Free Quote</a>
+        </div>
+        <div class="hero-highlights">
+          <div class="hero-hl">
+            <strong data-i18n="hl1Title">Structural Framing</strong>
+            <span data-i18n="hl1Desc">New homes, additions &amp; subfloors</span>
+          </div>
+          <div class="hero-hl">
+            <strong data-i18n="hl2Title">Roof Trusses &amp; Decks</strong>
+            <span data-i18n="hl2Desc">Built straight, strong &amp; to code</span>
+          </div>
+          <div class="hero-hl">
+            <strong data-i18n="hl3Title">On-Time Delivery</strong>
+            <span data-i18n="hl3Desc">Reliable scheduling &amp; clean sites</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo-frame">
+        <img src="images/project_real_1.jpg" alt="Alvarez Carpentry LLC crew installing engineered floor framing and subfloor" onclick="openLightbox('images/project_real_1.jpg', document.getElementById('p2Title').innerText)">
+        <div class="hero-photo-caption">
+          <div>
+            <strong data-i18n="heroCapTitle">On-Site Structural Framing Crew</strong>
+            <span data-i18n="heroCapSub">Residential Framing &amp; Custom Carpentry</span>
+          </div>
+          <a href="tel:+15868832714" class="hero-call-pill" data-i18n="heroCapBtn">Free Estimate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="srvEyebrow">Our Specialization</span>
+        <h2 data-i18n="srvTitle">Complete Carpentry &amp; Framing Services</h2>
+        <p data-i18n="srvDesc">From ground-up residential framing to second-story additions and waterfront structures, we build every project with precision and pride.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-num">01</span>
+          <h3 data-i18n="s1Title">Custom Home Framing</h3>
+          <p data-i18n="s1Desc">Complete rough carpentry and structural wall framing for new residential homes, garages, and custom floor plans built strictly to blueprint specifications.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">02</span>
+          <h3 data-i18n="s2Title">Second-Story &amp; Home Additions</h3>
+          <p data-i18n="s2Desc">Expand your living space with seamless structural additions, second-floor build-outs, window and door framing, and exterior structural sheathing.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">03</span>
+          <h3 data-i18n="s3Title">Floor Joists &amp; Subfloor Systems</h3>
+          <p data-i18n="s3Desc">Engineered I-joist installation and high-strength subfloor decking engineered for quiet, level, and rock-solid residential floors.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">04</span>
+          <h3 data-i18n="s4Title">Roof Trusses &amp; Waterfront Framing</h3>
+          <p data-i18n="s4Desc">Accurate roof truss setting, rafters, gable framing, and specialized lakeside or boathouse wood structures engineered to weather every season.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">05</span>
+          <h3 data-i18n="s5Title">Interior &amp; Exterior Carpentry</h3>
+          <p data-i18n="s5Desc">Quality interior framing, remodeling partitions, fascia, soffits, porches, and exterior woodwork tailored to your property.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">06</span>
+          <h3 data-i18n="s6Title">Custom Decks &amp; Outdoor Structures</h3>
+          <p data-i18n="s6Desc">Durable wood decks, pergolas, covered patios, and custom outdoor carpentry designed to add lasting value and usability to your home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real Projects Section -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="prjEyebrow">Our Real Work</span>
+        <h2 data-i18n="prjTitle">Recent Framing &amp; Carpentry Projects</h2>
+        <p data-i18n="prjDesc">Actual on-site photos from Alvarez Carpentry LLC job sites. Click any project photo to inspect the detail up close.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card" onclick="openLightbox('images/project_real_2.jpg', document.getElementById('p1Title').innerText)">
+          <div class="project-img-wrap">
+            <img src="images/project_real_2.jpg" alt="Two-story residential custom framing and exterior sheathing">
+            <span class="project-tag" data-i18n="p1Tag">Home Addition</span>
+          </div>
+          <div class="project-body">
+            <h3 id="p1Title" data-i18n="p1Title">Two-Story Custom Framing &amp; Addition</h3>
+            <p data-i18n="p1Desc">Full upper-level structural framing, precision window openings, and exterior wall sheathing built cleanly over an existing residence.</p>
+          </div>
+        </div>
+
+        <div class="project-card" onclick="openLightbox('images/project_real_1.jpg', document.getElementById('p2Title').innerText)">
+          <div class="project-img-wrap">
+            <img src="images/project_real_1.jpg" alt="Engineered I-joist floor framing and AdvanTech subfloor installation">
+            <span class="project-tag" data-i18n="p2Tag">Floor Systems</span>
+          </div>
+          <div class="project-body">
+            <h3 id="p2Title" data-i18n="p2Title">Engineered Floor Joists &amp; Subfloor Decking</h3>
+            <p data-i18n="p2Desc">High-precision engineered floor joist layout and premium AdvanTech subfloor installation for a level, squeak-free foundation.</p>
+          </div>
+        </div>
+
+        <div class="project-card" onclick="openLightbox('images/project_real_3.jpg', document.getElementById('p3Title').innerText)">
+          <div class="project-img-wrap">
+            <img src="images/project_real_3.jpg" alt="Waterfront roof truss framing and lakeside wood structure">
+            <span class="project-tag" data-i18n="p3Tag">Roof Trusses</span>
+          </div>
+          <div class="project-body">
+            <h3 id="p3Title" data-i18n="p3Title">Waterfront Roof Truss &amp; Structure Framing</h3>
+            <p data-i18n="p3Desc">Custom lakeside timber framing and engineered roof truss installation built for strength, alignment, and long-term durability.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Why Us Section -->
+  <section class="why-section" id="why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-logo-panel">
+          <img src="images/logo_full.jpg" alt="Alvarez Carpentry LLC Official Logo">
+          <p data-i18n="whyLogoCaption">Built on hard work, straight lines, and honest craftsmanship.</p>
+        </div>
+
+        <div>
+          <div class="section-head" style="margin-bottom: 26px;">
+            <span class="eyebrow" data-i18n="whyEyebrow">Why Choose Us</span>
+            <h2 data-i18n="whyTitle">Where We Build Your Visions</h2>
+            <p data-i18n="whyDesc">At Alvarez Carpentry LLC, we treat every home and structure as if it were our own. No shortcuts, no guesswork — just dependable framing and carpentry done right the first time.</p>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar">
+              <h4 data-i18n="w1Title">Meticulous Planning</h4>
+              <p data-i18n="w1Desc">Every measurement, joist spacing, and framing layout is double-checked against your plans before we cut.</p>
+            </div>
+            <div class="pillar">
+              <h4 data-i18n="w2Title">On-Time Completion</h4>
+              <p data-i18n="w2Desc">We respect your schedule and keep your construction timeline moving forward without unnecessary delays.</p>
+            </div>
+            <div class="pillar">
+              <h4 data-i18n="w3Title">Honest Service</h4>
+              <p data-i18n="w3Desc">Direct communication with the crew doing the work, clear estimates, and zero hidden surprises.</p>
+            </div>
+            <div class="pillar">
+              <h4 data-i18n="w4Title">Built to Last</h4>
+              <p data-i18n="w4Desc">Strong materials, clean fastening, and structural integrity that passes inspection with confidence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Free Quote Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="cntEyebrow">Get Your Free Consultation</span>
+        <h2 data-i18n="cntTitle">Request a Free Quote Today</h2>
+        <p data-i18n="cntDesc">Call us directly or send your project details below. We will review your plans and get back to you promptly.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-item">
+            <small data-i18n="cntPhoneLbl">Call or Text Us Directly</small>
+            <a href="tel:+15868832714">(586) 883-2714</a>
+          </div>
+          <div class="contact-item">
+            <small data-i18n="cntEmailLbl">Email</small>
+            <a href="mailto:info@alvarezcarpentry.com">info@alvarezcarpentry.com</a>
+          </div>
+          <div class="contact-item">
+            <small data-i18n="cntHoursLbl">Working Hours</small>
+            <span data-i18n="cntHoursVal">Monday - Saturday: 7:00 AM - 6:00 PM</span>
+          </div>
+          <div class="contact-item">
+            <small data-i18n="cntAreaLbl">Service Area</small>
+            <span data-i18n="cntAreaVal">Metro Detroit &amp; Surrounding Michigan Communities</span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <form id="quoteForm" onsubmit="submitQuoteForm(event)">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="qName" data-i18n="fName">Your Name</label>
+                <input type="text" id="qName" required placeholder="John Smith">
+              </div>
+              <div class="form-group">
+                <label for="qPhone" data-i18n="fPhone">Phone Number</label>
+                <input type="tel" id="qPhone" required placeholder="(586) 555-0199">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="qService" data-i18n="fService">Project Type</label>
+              <select id="qService">
+                <option value="Custom Home Framing">Custom Home Framing</option>
+                <option value="Second-Story / Room Addition">Second-Story / Room Addition</option>
+                <option value="Floor Joists & Subfloor">Floor Joists &amp; Subfloor</option>
+                <option value="Roof Trusses / Waterfront Structure">Roof Trusses / Waterfront Structure</option>
+                <option value="Custom Deck / Porch">Custom Deck / Porch</option>
+                <option value="Interior / Exterior Remodeling">Interior / Exterior Remodeling</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="qDetails" data-i18n="fDetails">Project Details</label>
+              <textarea id="qDetails" rows="4" required placeholder="Tell us about your project, location, and timeline..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="fSubmit">Send Free Quote Request</button>
+            <p class="form-note" data-i18n="fNote">Prefer a faster response? Call or text (586) 883-2714 directly.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Alvarez Carpentry LLC. <span data-i18n="footerRights">All rights reserved.</span> | <a href="tel:+15868832714" style="color: #f3c265; font-weight: 700;">(586) 883-2714</a></p>
+    </div>
+  </footer>
+
+  <!-- Photo Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-inner" onclick="event.stopPropagation()">
+      <button type="button" class="lightbox-close" onclick="closeLightbox()">Close</button>
+      <img id="lightboxImg" src="" alt="Project preview">
+      <div class="lightbox-caption" id="lightboxCap"></div>
+    </div>
+  </div>
+
+  <script>
+    const TEXTS = {
+      en: {
+        topbarLeft: 'Alvarez Carpentry LLC | Residential Framing & Custom Carpentry',
+        topbarPhone: 'Call Today: (586) 883-2714',
+        brandTag: 'Framing & Construction',
+        navHome: 'Home', navServices: 'Services', navProjects: 'Projects', navWhy: 'About', navContact: 'Contact',
+        heroBadge: 'Broad Vision | Honest Service | Great Value',
+        heroTitle: 'Precision Structural Framing & Custom Carpentry',
+        heroSubtitle: 'Our goal then and now is to deliver quality, on-time carpentry and framing projects built with solid craftsmanship, honest communication, and structural accuracy.',
+        ctaCall: 'Call (586) 883-2714',
+        ctaQuote: 'Get a Free Quote',
+        hl1Title: 'Structural Framing', hl1Desc: 'New homes, additions & subfloors',
+        hl2Title: 'Roof Trusses & Decks', hl2Desc: 'Built straight, strong & to code',
+        hl3Title: 'On-Time Delivery', hl3Desc: 'Reliable scheduling & clean sites',
+        heroCapTitle: 'On-Site Structural Framing Crew',
+        heroCapSub: 'Residential Framing & Custom Carpentry',
+        heroCapBtn: 'Free Estimate',
+        srvEyebrow: 'Our Specialization',
+        srvTitle: 'Complete Carpentry & Framing Services',
+        srvDesc: 'From ground-up residential framing to second-story additions and waterfront structures, we build every project with precision and pride.',
+        s1Title: 'Custom Home Framing', s1Desc: 'Complete rough carpentry and structural wall framing for new residential homes, garages, and custom floor plans built strictly to blueprint specifications.',
+        s2Title: 'Second-Story & Home Additions', s2Desc: 'Expand your living space with seamless structural additions, second-floor build-outs, window and door framing, and exterior structural sheathing.',
+        s3Title: 'Floor Joists & Subfloor Systems', s3Desc: 'Engineered I-joist installation and high-strength subfloor decking engineered for quiet, level, and rock-solid residential floors.',
+        s4Title: 'Roof Trusses & Waterfront Framing', s4Desc: 'Accurate roof truss setting, rafters, gable framing, and specialized lakeside or boathouse wood structures engineered to weather every season.',
+        s5Title: 'Interior & Exterior Carpentry', s5Desc: 'Quality interior framing, remodeling partitions, fascia, soffits, porches, and exterior woodwork tailored to your property.',
+        s6Title: 'Custom Decks & Outdoor Structures', s6Desc: 'Durable wood decks, pergolas, covered patios, and custom outdoor carpentry designed to add lasting value and usability to your home.',
+        prjEyebrow: 'Our Real Work',
+        prjTitle: 'Recent Framing & Carpentry Projects',
+        prjDesc: 'Actual on-site photos from Alvarez Carpentry LLC job sites. Click any project photo to inspect the detail up close.',
+        p1Tag: 'Home Addition', p1Title: 'Two-Story Custom Framing & Addition', p1Desc: 'Full upper-level structural framing, precision window openings, and exterior wall sheathing built cleanly over an existing residence.',
+        p2Tag: 'Floor Systems', p2Title: 'Engineered Floor Joists & Subfloor Decking', p2Desc: 'High-precision engineered floor joist layout and premium AdvanTech subfloor installation for a level, squeak-free foundation.',
+        p3Tag: 'Roof Trusses', p3Title: 'Waterfront Roof Truss & Structure Framing', p3Desc: 'Custom lakeside timber framing and engineered roof truss installation built for strength, alignment, and long-term durability.',
+        whyEyebrow: 'Why Choose Us',
+        whyTitle: 'Where We Build Your Visions',
+        whyDesc: 'At Alvarez Carpentry LLC, we treat every home and structure as if it were our own. No shortcuts, no guesswork — just dependable framing and carpentry done right the first time.',
+        whyLogoCaption: 'Built on hard work, straight lines, and honest craftsmanship.',
+        w1Title: 'Meticulous Planning', w1Desc: 'Every measurement, joist spacing, and framing layout is double-checked against your plans before we cut.',
+        w2Title: 'On-Time Completion', w2Desc: 'We respect your schedule and keep your construction timeline moving forward without unnecessary delays.',
+        w3Title: 'Honest Service', w3Desc: 'Direct communication with the crew doing the work, clear estimates, and zero hidden surprises.',
+        w4Title: 'Built to Last', w4Desc: 'Strong materials, clean fastening, and structural integrity that passes inspection with confidence.',
+        cntEyebrow: 'Get Your Free Consultation',
+        cntTitle: 'Request a Free Quote Today',
+        cntDesc: 'Call us directly or send your project details below. We will review your plans and get back to you promptly.',
+        cntPhoneLbl: 'Call or Text Us Directly',
+        cntEmailLbl: 'Email',
+        cntHoursLbl: 'Working Hours',
+        cntHoursVal: 'Monday - Saturday: 7:00 AM - 6:00 PM',
+        cntAreaLbl: 'Service Area',
+        cntAreaVal: 'Metro Detroit & Surrounding Michigan Communities',
+        fName: 'Your Name', fPhone: 'Phone Number', fService: 'Project Type', fDetails: 'Project Details',
+        fSubmit: 'Send Free Quote Request',
+        fNote: 'Prefer a faster response? Call or text (586) 883-2714 directly.',
+        footerRights: 'All rights reserved.'
+      },
+      es: {
+        topbarLeft: 'Alvarez Carpentry LLC | Estructuras de Madera y Carpinteria Residencial',
+        topbarPhone: 'Llamenos Hoy: (586) 883-2714',
+        brandTag: 'Framing y Construccion',
+        navHome: 'Inicio', navServices: 'Servicios', navProjects: 'Proyectos', navWhy: 'Nosotros', navContact: 'Contacto',
+        heroBadge: 'Vision Amplia | Servicio Honesto | Gran Valor',
+        heroTitle: 'Framing Estructural de Precision y Carpinteria a la Medida',
+        heroSubtitle: 'Nuestra meta ayer y hoy es entregar proyectos de carpinteria y framing a tiempo, con excelente mano de obra, trato honesto y precision estructural.',
+        ctaCall: 'Llamar al (586) 883-2714',
+        ctaQuote: 'Pedir Presupuesto Gratis',
+        hl1Title: 'Framing Estructural', hl1Desc: 'Casas nuevas, ampliaciones y subpisos',
+        hl2Title: 'Techos y Terrazas', hl2Desc: 'Construidos derechos, firmes y bajo codigo',
+        hl3Title: 'Entrega Puntual', hl3Desc: 'Cumplimiento en fechas y obra limpia',
+        heroCapTitle: 'Equipo de Framing en Obra',
+        heroCapSub: 'Framing Residencial y Carpinteria',
+        heroCapBtn: 'Presupuesto Gratis',
+        srvEyebrow: 'Nuestra Especialidad',
+        srvTitle: 'Servicios Completos de Carpinteria y Framing',
+        srvDesc: 'Desde casas nuevas hasta ampliaciones de segundo piso y estructuras frente al lago, construimos cada obra con precision y orgullo.',
+        s1Title: 'Framing de Casas Nuevas', s1Desc: 'Carpinteria estructural completa y levantamiento de muros para casas residenciales, garajes y planos a la medida.',
+        s2Title: 'Ampliaciones y Segundos Pisos', s2Desc: 'Amplie su hogar con estructuras integradas, construccion de segundo nivel, marcos de ventanas y recubrimiento exterior.',
+        s3Title: 'Vigas y Sistemas de Subpiso', s3Desc: 'Instalacion profesional de vigas estructurales y subpisos AdvanTech para pisos nivelados, silenciosos y firmes.',
+        s4Title: 'Cerchas de Techo y Obras en Lago', s4Desc: 'Montaje preciso de cerchas (trusses), techos y estructuras de madera frente al lago diseñadas para resistir cada temporada.',
+        s5Title: 'Carpinteria Interior y Exterior', s5Desc: 'Framing interior, remodelaciones, divisiones, porches y acabados exteriores en madera adaptados a su propiedad.',
+        s6Title: 'Decks y Estructuras Exteriores', s6Desc: 'Terrazas de madera duraderas, pergolas y patios techados que aumentan el valor y disfrute de su casa.',
+        prjEyebrow: 'Nuestro Trabajo Real',
+        prjTitle: 'Proyectos Recientes de Framing y Carpinteria',
+        prjDesc: 'Fotografias reales tomadas en obra por Alvarez Carpentry LLC. Haga clic en cualquier foto para verla en grande.',
+        p1Tag: 'Ampliacion', p1Title: 'Framing de Segundo Piso y Ampliacion', p1Desc: 'Estructura completa de nivel superior, aberturas de ventanas de precision y recubrimiento exterior sobre residencia existente.',
+        p2Tag: 'Subpisos', p2Title: 'Vigas Estructurales y Subpiso AdvanTech', p2Desc: 'Armado de alta precision de vigas de piso e instalacion de subpiso AdvanTech para una base nivelada y firme.',
+        p3Tag: 'Techos', p3Title: 'Estructura de Techo y Cerchas Frente al Lago', p3Desc: 'Construccion de estructura en madera y colocacion de cerchas de techo diseñadas para maxima resistencia y alineacion.',
+        whyEyebrow: 'Por Que Elegirnos',
+        whyTitle: 'Donde Construimos Sus Proyectos',
+        whyDesc: 'En Alvarez Carpentry LLC trabajamos cada propiedad como si fuera nuestra. Sin atajos ni improvisaciones — carpinteria confiable hecha bien desde la primera vez.',
+        whyLogoCaption: 'Construido con trabajo duro, lineas rectas y oficio honesto.',
+        w1Title: 'Planeacion Minuciosa', w1Desc: 'Revisamos cada medida, separacion de vigas y plano antes de realizar cada corte.',
+        w2Title: 'Entrega a Tiempo', w2Desc: 'Respetamos su calendario para que su obra avance sin retrasos innecesarios.',
+        w3Title: 'Trato Directo y Honesto', w3Desc: 'Comunicacion directa con el equipo en obra, presupuestos claros y cero sorpresas.',
+        w4Title: 'Hecho Para Durar', w4Desc: 'Materiales resistentes, fijacion limpia e integridad estructural lista para pasar inspeccion.',
+        cntEyebrow: 'Consulte Sin Compromiso',
+        cntTitle: 'Solicite Su Presupuesto Gratis Hoy',
+        cntDesc: 'Llamenos directamente o envienos los detalles de su proyecto. Revisaremos sus planos y le responderemos a la brevedad.',
+        cntPhoneLbl: 'Llame o Envie Mensaje Directo',
+        cntEmailLbl: 'Correo Electronico',
+        cntHoursLbl: 'Horario de Atencion',
+        cntHoursVal: 'Lunes a Sabado: 7:00 AM - 6:00 PM',
+        cntAreaLbl: 'Zona de Servicio',
+        cntAreaVal: 'Area Metropolitana de Detroit y Comunidades Cercanas en Michigan',
+        fName: 'Su Nombre', fPhone: 'Telefono', fService: 'Tipo de Proyecto', fDetails: 'Detalles del Proyecto',
+        fSubmit: 'Enviar Solicitud de Presupuesto',
+        fNote: 'Prefiere respuesta inmediata? Llame o envie mensaje al (586) 883-2714.',
+        footerRights: 'Todos los derechos reservados.'
+      }
+    };
+
+    function setLang(lang) {
+      const dict = TEXTS[lang] || TEXTS.en;
+      document.documentElement.lang = lang;
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+      document.getElementById('btnEs').classList.toggle('active', lang === 'es');
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCap').textContent = caption || '';
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    function submitQuoteForm(ev) {
+      ev.preventDefault();
+      const name = document.getElementById('qName').value.trim();
+      const phone = document.getElementById('qPhone').value.trim();
+      const service = document.getElementById('qService').value;
+      const details = document.getElementById('qDetails').value.trim();
+      const subject = encodeURIComponent('Free Quote Request - ' + service + ' (' + name + ')');
+      const body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Phone: ' + phone + '\n' +
+        'Project Type: ' + service + '\n\n' +
+        'Details:\n' + details
+      );
+      window.location.href = 'mailto:info@alvarezcarpentry.com?subject=' + subject + '&body=' + body;
+    }
+  </script>
+</body>
+</html>
